@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quem é Mais? 😈</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================
+       TELA INICIAL
+  ====================== -->
+  <section id="tela-inicial">
+    <h1>🎮 Quem é Mais?</h1>
+
+    <div class="card">
+      <h3>Criar sala</h3>
+      <button onclick="criarSala('familia')">Família 👨‍👩‍👧</button>
+      <button onclick="criarSala('amigos')">Amigos 🍻</button>
+    </div>
+
+    <div class="card">
+      <h3>Entrar em uma sala</h3>
+      <input id="codigoSala" placeholder="Código da sala" />
+      <button onclick="entrarSalaManual()">Entrar</button>
+    </div>
+  </section>
+
+  <!-- =====================
+       TELA DA SALA
+  ====================== -->
+  <section id="tela-sala" style="display:none;">
+
+    <h2 id="sala">Sala</h2>
+
+    <div class="card">
+      <h3 id="pergunta">Aguardando pergunta...</h3>
+    </div>
+
+    <div class="card">
+      <h3>Jogadores</h3>
+      <ul id="jogadores"></ul>
+    </div>
+
+    <div id="botoes" class="card" style="display:none;">
+      <p>Clique em alguém para votar 👇</p>
+    </div>
+
+    <div class="card resultado">
+      <h3 id="resultado"></h3>
+    </div>
+
+  </section>
+
+  <!-- =====================
+       SCRIPTS
+  ====================== -->
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
